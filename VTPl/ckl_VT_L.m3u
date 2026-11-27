@@ -408,6 +408,8 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-name="东森超视" tvg-logo="https://tb.zbds.top/logo/东森超视.png" group-title="🌊港·澳·台",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="潮州综合" tvg-logo="https://tb.zbds.top/logo/潮州综合.png" group-title="☘️广东频道",潮州综合
+http://120.87.19.109:80/PLTV/88888973/224/3221226697/371689784.smil/index.m3u8?fmt=ts2hls&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=SCemFoU6RCre%2BuaT%2BKNGsqfV6UAJ9sXEGoeoRc2hYRkTxnQGof5ZiEgkcvxZ4PFD2Frk3p%2FNhrEK5sDmMGNM3AhcNzALP25uXm6XYVM3UxWTPfznWbMXUWJ%2BTPvJfJCC%3A20261126232931%2C10500001485427%2C120.86.37.178%2C20261126232931%2Curn%3AHuawei%3AliveTV%3AXTV371689783%2C10001000349968%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371689784%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAEWOwWrDMBBE_0ZHYSmy1zrolBIoFLcQt9cysTaqiWylkhPo3zdOA73OzBvekjHw85OjVun2QMay3hhCY0k38LX1TeuVAonC311yWgyIcZxDl_yKfey3n0pXsiWpammM6Ne_XURw1X3aXaYD539uz_k6Dux8OcorikQImQOWMc3yLeLnPcfHRHD_cFNkazJV3dhqQ2JZ0x7ldGvEF8o2TWdk9i8p3AF3RCwszhhOCNxhYjdfYvzjXrO_2fwCebPN-fUAAAA
+#EXTINF:-1 tvg-name="潮州综合" tvg-logo="https://tb.zbds.top/logo/潮州综合.png" group-title="☘️广东频道",潮州综合
 http://211.97.63.3:3443/hls/503/index.m3u8
 #EXTINF:-1 tvg-name="潮州综合" tvg-logo="https://tb.zbds.top/logo/潮州综合.png" group-title="☘️广东频道",潮州综合
 http://113.77.25.80:8188/rtp/239.253.43.70:5146
@@ -419,6 +421,8 @@ http://183.10.182.66:8188/rtp/239.253.43.75:5146
 http://113.110.77.186:8188/udp/239.253.43.70:5146
 #EXTINF:-1 tvg-name="潮州综合" tvg-logo="https://tb.zbds.top/logo/潮州综合.png" group-title="☘️广东频道",潮州综合
 http://116.21.204.155:9523/udp/239.253.43.70:5146
+#EXTINF:-1 tvg-name="潮州民生" tvg-logo="https://tb.zbds.top/logo/潮州民生.png" group-title="☘️广东频道",潮州民生
+http://120.87.19.109:80/PLTV/88888973/224/3221226707/371689860.smil/index.m3u8?fmt=ts2hls&rrsip=120.87.4.103:80&zoneoffset=0&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=SCemFoU6RCre%2BuaT%2BKNGsqfV6UAJ9sXEGoeoRc2hYRkTxnQGof5ZiEgkcvxZ4PFD2Frk3p%2FNhrEK5sDmMGNM3HOAnHT4fD9OPpSYLpdZ3g6TPfznWbMXUWJ%2BTPvJfJCC%3A20261126232931%2C10500001485427%2C120.86.37.178%2C20261126232931%2Curn%3AHuawei%3AliveTV%3AXTV371689859%2C10001000349968%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C371689860%2CEND&GuardEncType=2&it=H4sIAAAAAAAAAEWOwWrDMBBE_0ZHYSmy1zrolBIoFLcQt9cysTaqiWylkhPo3zdOA73OzBvekjHw85OjVun2QMay3hhCY0k38LX1TeuVAonC311yWgyIcZxDl_yKfey3n0pXsiWpammM6Ne_XURw1X3aXaYD539uz_k6Dux8OcorikQImQOWMc3yLeLnPcfHRHD_cFNkazJV3dhqQ2JZ0x7ldGvEF8o2TWdk9i8p3AF3RCwszhhOCNxhYjdfYvzjXrO_2fwCebPN-fUAAAA
 #EXTINF:-1 tvg-name="潮州民生" tvg-logo="https://tb.zbds.top/logo/潮州民生.png" group-title="☘️广东频道",潮州民生
 http://183.10.182.66:8188/rtp/239.253.43.75:5146
 #EXTINF:-1 tvg-name="潮州民生" tvg-logo="https://tb.zbds.top/logo/潮州民生.png" group-title="☘️广东频道",潮州民生
